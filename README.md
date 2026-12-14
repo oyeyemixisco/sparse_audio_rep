@@ -63,7 +63,7 @@ An optional offline synthetic benchmark is available with `python experiment.py`
 
 ## Limitations
 
-The evaluation uses a small subset and one held-out fold; results are not a full ESC-50 benchmark. Sparse activations do not establish semantic interpretability without further analysis. The models operate on individual frames rather than temporal sequences and do not use pretrained self-supervised audio embeddings. Future work could explore temporal sparse encoders, pretrained embeddings, five-fold evaluation and perceptual listening tests.
+The evaluation uses a small subset (audio) and one held-out fold; results are not a full ESC-50 benchmark. Sparse activations do not establish semantic interpretability without further analysis. The models operate on individual frames rather than temporal sequences and do not use pretrained self-supervised audio embeddings. Future work could explore temporal sparse encoders, pretrained embeddings, five-fold evaluation and perceptual listening tests.
 
 ## References
 
