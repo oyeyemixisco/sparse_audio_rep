@@ -69,5 +69,3 @@ The evaluation uses a small subset and one held-out fold; results are not a full
 
 - Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. ACM Multimedia.
 - [Official ESC-50 repository](https://github.com/karolpiczak/ESC-50)
-
-AI-assisted starter code was used in developing this prototype.
